@@ -1,0 +1,9 @@
+Chủ đề 4: Hệ thống hỏi đáp tài liệu nội bộ doanh nghiệp bằng RAG 
+  Link: https://docs.google.com/spreadsheets/d/1SIXug24VWHy9Icc1E25RPjr_CtGqmniqNbuSNhN2pqQ/edit?gid=1024970905#gid=1024970905
+  Yêu cầu kiến trúc và hạ tầng bắt buộc: 
+    • Tách dịch vụ API, worker nạp tài liệu, dịch vụ truy xuất, dịch vụ sinh (gọi LLM qua 
+        lớp trừu tượng có mock và có thể đổi nhà cung cấp hoặc mô hình chạy cục bộ). 
+    • Hàng đợi cho tác vụ nạp; cache kết quả embedding/câu trả lời; giới hạn tốc độ và hạn 
+        mức token theo người dùng. 
+    • Phòng chống prompt injection từ nội dung tài liệu; lọc quyền trước khi đưa ngữ cảnh 
+        vào LLM.
